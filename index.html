@@ -28,6 +28,7 @@ h1{font:600 clamp(36px,6.4vw,68px)/1.06 ui-serif,"Iowan Old Style",Georgia,serif
 .hero p{max-width:56ch;font-size:19px;color:var(--soft);margin:0 0 30px}
 .btn{display:inline-block;background:var(--brand);color:var(--bg);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:8px}
 .btn:hover{opacity:.9}
+.more{display:inline-block;padding:12px 14px;font-weight:600}
 h2{font:600 30px/1.2 ui-serif,"Iowan Old Style",Georgia,serif;margin:0 0 8px}
 section{padding:48px 0}
 .item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) 140px;gap:8px 32px;padding:26px 0;border-top:1px solid var(--line);align-items:baseline}
@@ -39,20 +40,21 @@ section{padding:48px 0}
 .contact p{margin:0 0 6px;max-width:58ch;color:var(--soft)}
 .mail{font-size:clamp(20px,4vw,28px);font-weight:600;overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--soft);font-size:15px}
-@media(max-width:760px){.links{justify-content:flex-start}.hero{padding-top:40px;padding-bottom:40px}.item{grid-template-columns:1fr}.contact{padding:24px}}
+@media(max-width:760px){header .w{flex-wrap:wrap}.links{justify-content:flex-start}.hero{padding-top:40px;padding-bottom:40px}.item{grid-template-columns:1fr}.contact{padding:24px}}
 </style>
 </head>
 <body>
-<header><div class="w"><strong>Davyd Voitenko</strong><nav><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="w"><strong>Davyd Voitenko</strong><nav><a href="https://app.cryptolend.fun/">Newsroom login</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
 <main>
 <div class="w hero">
 <h1>Software for publishers and video editors</h1>
 <p>I build open-source desktop apps and graphics libraries. They help turn notes into posts, data into news graphics, and long manual checks into one click.</p>
-<a class="btn" href="#projects">See the projects</a>
+<a class="btn" href="https://app.cryptolend.fun/">Open the newsroom</a> <a class="more" href="#projects">See the projects</a>
 </div>
 <section id="projects"><div class="w">
 <h2>Projects</h2>
 <div>
+<article class="item"><h3>Newsroom portal</h3><p>Online workspace for Telegram channels: collect sources, edit drafts and publish through a bot. The interface is in Russian.</p><div class="links"><a href="https://app.cryptolend.fun/">Log in</a></div></article>
 <article class="item"><h3>Channel Newsroom</h3><p>Turns notes into Telegram posts. You compare each draft with its source and approve it before it is sent. Desktop app and browser demo in 15 languages.</p><div class="links"><a href="https://davidvoitenko.github.io/channel-newsroom/">Demo</a><a href="https://github.com/DavidVoitenko/channel-newsroom">Code</a></div></article>
 <article class="item"><h3>Newsplates</h3><p>Charts, maps and market graphics for Remotion, drawn in the style of a television newsroom.</p><div class="links"><a href="https://davidvoitenko.github.io/newsplates/">Demo</a><a href="https://github.com/DavidVoitenko/newsplates">Code</a></div></article>
 <article class="item"><h3>Labplates</h3><p>Twenty-six animated scientific instruments for video, drawn in plain canvas with no dependencies.</p><div class="links"><a href="https://davidvoitenko.github.io/labplates/">Demo</a><a href="https://github.com/DavidVoitenko/labplates">Code</a></div></article>
